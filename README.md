@@ -50,16 +50,15 @@ graph TD
 - **Is:** A distributed web platform to browse metrics by geography, drill into states/counties, export CSV, consult an AI agent, and monitor system health via observability dashboards.
 - **Isn’t:** A simple data warehouse or generic charting library. It is a specialized, intelligent analytics suite for public utility datasets.
 
-### ✨ Key Features
-- **Hybrid Intelligence**: Combines the speed of determinisic rules (Regex/Python) with the flexibility of Generative AI (LLMs) to answer any question without hallucinations.
-- **Automated Metadata Discovery**: Data adapters "announce" their capabilities via Kafka. The AI Agent automatically consumes these announcements, enabling "Zero-Shot" understanding of new data sources without code changes.
-- **Natural Language Querying**: Ask questions like "Where is electricity cheapest?" and get grounded responses with data provenance.
-- **Geospatial Visualization**: Interactive chlorophyll maps layered with Census and Energy data.
-
-
 ---
 
 ## ✨ Key Features
+
+**Platform Capabilities:**
+- **Hybrid Intelligence**: Combines the speed of deterministic rules (Regex/Python) with the flexibility of Generative AI (LLMs) to answer any question without hallucinations.
+- **Automated Metadata Discovery**: Data adapters "announce" their capabilities via Kafka. The AI Agent automatically consumes these announcements, enabling "Zero-Shot" understanding of new data sources without code changes.
+- **Natural Language Querying**: Ask questions like "Where is electricity cheapest?" and get grounded responses with data provenance.
+- **Geospatial Visualization**: Interactive choropleth maps layered with Census and Energy data.
 
 ### 1. 🌎 Geospatial Visualization & Analysis
 - **Interactive Maps:** Drill down from State level to County level.
